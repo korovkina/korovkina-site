@@ -229,6 +229,7 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); line-height: 1.15; }
 /* страница для работодателей (/en/backend/): кейсы «контекст → решение → результат» и краткий опыт */
 .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 @media (max-width: 900px) { .cases { grid-template-columns: minmax(0, 1fr); } }
+.case-wide { grid-column: 1 / -1; }
 .case { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
 .case-where { margin: 0; font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ptr); font-weight: 500; }
 .case h3 { font-family: var(--f-display); font-size: 1.3rem; line-height: 1.25; margin: 8px 0 14px; }

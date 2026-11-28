@@ -80,7 +80,7 @@
     <section class="section" id="cases" aria-labelledby="cases-title">
       <div class="wrap">
         <p class="section-label"><b>node 1</b> case studies</p>
-        <h2 id="cases-title">Four problems behind the CV</h2>
+        <h2 id="cases-title">Five problems behind the CV</h2>
         <div class="cases">
           <article class="case">
             <p class="case-where">Yandex · core billing</p>
@@ -139,6 +139,21 @@
               <dd>Tens of terabytes of audio in a year. Our speech recognition model was trained only on data the platform prepared. I documented it before leaving, and it kept being used after.</dd>
               <dt>What I’d do differently</dt>
               <dd>It ran on my workstation, with data in folders, and hit the memory limit when I ran it in several threads. Today I’d run it on a server and keep the data in a database.</dd>
+            </dl>
+          </article>
+
+          <article class="case case-wide">
+            <p class="case-where">Side project · built with Claude Code</p>
+            <h3>This site: a teaching platform with no server</h3>
+            <dl>
+              <dt>Context</dt>
+              <dd>I needed one place for my teaching: open articles, Python exercises students can solve right on the page, and private course materials for my students. All of it on free static hosting (GitHub Pages): no server, no database, nothing to maintain.</dd>
+              <dt>What I did</dt>
+              <dd>Designed and built the site in about two weeks with Claude Code as my pair programmer. Python build scripts turn Markdown into pages: articles with code in several languages, 11 collections of Python exercises (143 tasks) and three private courses. Lessons of the core course read as decks of one-screen cards, with reading progress.</dd>
+              <dt>Key decisions</dt>
+              <dd>Without a server, access control and code execution had to move to the browser. Course pages are encrypted at build time (AES-256-GCM, each page bound to its own path), and the key travels in the URL fragment, which browsers never send to a server. Students’ Python runs in the browser with Pyodide, in a Web Worker with a timeout, and the output is compared with the expected one.</dd>
+              <dt>Result</dt>
+              <dd>A site that costs nothing to host and has no backend, cookies or analytics. And a 404 page where a fish binary-searches the site for the address you were looking for. <a href="https://github.com/korovkina/korovkina-site" rel="noopener">The code is on GitHub</a>.</dd>
             </dl>
           </article>
         </div>
