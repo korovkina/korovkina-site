@@ -226,6 +226,23 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); line-height: 1.15; }
 }
 .program strong { font-weight: 600; line-height: 1.3; }
 .program span { color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+/* страница для работодателей (/en/backend/): кейсы «контекст → решение → результат» и краткий опыт */
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+@media (max-width: 900px) { .cases { grid-template-columns: minmax(0, 1fr); } }
+.case { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+.case-where { margin: 0; font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ptr); font-weight: 500; }
+.case h3 { font-family: var(--f-display); font-size: 1.3rem; line-height: 1.25; margin: 8px 0 14px; }
+.case dl { margin: 0; display: grid; gap: 4px; }
+.case dt { font-family: var(--f-mono); font-size: 0.75rem; color: var(--muted); margin-top: 10px; }
+.case dt:first-child { margin-top: 0; }
+.case dd { margin: 0; font-size: 0.975rem; line-height: 1.55; }
+.timeline { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--line); }
+.timeline li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 4px 20px; padding: 12px 0 12px 20px; position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -6px; top: 20px; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ptr); }
+.timeline .when { font-family: var(--f-mono); font-size: 0.8125rem; color: var(--muted); padding-top: 3px; }
+.timeline strong { font-weight: 600; }
+.timeline .t { display: block; color: var(--muted); font-size: 0.9375rem; margin-top: 2px; }
+@media (max-width: 560px) { .timeline li { grid-template-columns: minmax(0, 1fr); } }
 .course-format {
   margin-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px 32px; align-items: center;
   background: var(--soft); border-radius: 16px; padding: 24px 26px;

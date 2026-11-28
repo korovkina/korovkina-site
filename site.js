@@ -189,8 +189,8 @@
   }
   function navTarget() {
     var noneItem = chainItem(".none");
-    if (chainEl.querySelector('a[href="#about"]')) {
-      // главная: раздел, до которого дочитали; в самом низу — None
+    if (chainEl.querySelector('a[href^="#"]:not([href="#top"])')) {
+      // одностраничник (главная, /en/backend/): раздел, до которого дочитали; в самом низу — None
       var doc = document.documentElement;
       if (window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 4) return noneItem;
       var line = window.innerHeight * 0.35, id = "top";

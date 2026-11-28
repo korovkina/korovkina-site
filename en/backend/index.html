@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tatiana Korovkina — Python backend engineer</title>
+  <meta name="description" content="Tatiana Korovkina, Python backend engineer: payment and data systems at Yandex’s core billing platform and at Ashmanov Neural Networks. Case studies behind the CV.">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Tatiana Korovkina — Python backend engineer">
+  <meta property="og:description" content="Payment and data systems in Python: the problems behind the CV, the decisions and the results.">
+  <meta property="og:url" content="https://korovkina.uk/en/backend/">
+  <link rel="canonical" href="https://korovkina.uk/en/backend/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../fonts/SourceSerif4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/IBMPlexSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <nav aria-label="Page sections">
+        <ol class="chain">
+          <li><a class="head" href="#top">head</a></li>
+          <li><a href="#cases">Case studies</a></li>
+          <li><a href="#how">How I work</a></li>
+          <li><a href="#now">Now</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><span class="none">None</span></li>
+        </ol>
+      </nav>
+      <div class="head-tools">
+        <div class="theme-switch" role="group" aria-label="Colour theme" hidden>
+          <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+          <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.4 6.4 0 0 0 10.1 10.1Z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+        <p class="eyebrow">Python backend engineer · London, UK</p>
+        <h1 class="hello">My name is <span class="name">Tatiana Korovkina</span></h1>
+        <p class="lead">
+          For 6+ years I’ve built payment and data-heavy systems in Python: at Yandex’s core billing platform and in a machine learning team at Ashmanov Neural Networks.
+          <span class="muted">You already have my CV. This page shows what’s behind it: the problems, the decisions I made and what I’d do differently.</span>
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#cases">Case studies</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="nodes" aria-hidden="true">
+          <span class="node"><span>context</span><span class="nx"></span></span>
+          <span class="link"><i class="arrow"></i><span class="node"><span>decision</span><span class="nx"></span></span></span>
+          <span class="link"><i class="arrow"></i><span class="node"><span>result</span><span class="nx"></span></span></span>
+          <span class="link"><i class="arrow"></i><span class="node last"><span>lesson</span><span class="nx"></span></span></span>
+        </div>
+        </div>
+        <figure class="hero-photo">
+          <picture>
+            <source srcset="../../images/tatiana.webp" type="image/webp">
+            <img src="../../images/tatiana.jpg" width="800" height="1000" alt="Tatiana Korovkina" fetchpriority="high">
+          </picture>
+          <span class="its-me" aria-hidden="true">
+            <span class="its-me-text">this is me</span>
+            <svg class="its-me-arrow" viewBox="0 0 60 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4C10 22 24 36 50 40"/><path d="M41 32L51 40L40 45"/></svg>
+          </span>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="cases" aria-labelledby="cases-title">
+      <div class="wrap">
+        <p class="section-label"><b>node 1</b> case studies</p>
+        <h2 id="cases-title">Four problems behind the CV</h2>
+        <div class="cases">
+          <article class="case">
+            <p class="case-where">Yandex · core billing</p>
+            <h3>Refunds: from five days to under an hour</h3>
+            <dl>
+              <dt>Context</dt>
+              <dd>Refunds were handled by hand by a small support team. Every request needed many manual checks, so a refund took five days.</dd>
+              <dt>What I did</dt>
+              <dd>Designed and launched an automated refund pipeline on Yandex’s internal DAG platform (comparable to Airflow). It calls 10+ internal APIs to check the payment for fraud and collect the full context of the transaction.</dd>
+              <dt>Key decision</dt>
+              <dd>Once the pipeline made the decision, support agents no longer needed to see payment data, so I removed their access to it and closed a serious security gap. Ambiguous cases and large refunds still go to a person.</dd>
+              <dt>Result</dt>
+              <dd>Refunds went from five days to under an hour. My manager estimated the savings at over $1M a year: support time, plus fraudulent refunds that no longer slip through by mistake.</dd>
+            </dl>
+          </article>
+
+          <article class="case">
+            <p class="case-where">Yandex · core billing</p>
+            <h3>Reconciliation: lost money down to near zero</h3>
+            <dl>
+              <dt>Context</dt>
+              <dd>Advertising payments pass through several stages: pricing with discounts, promotions and virtual money, then copying between two databases. Money was getting lost along the way, millions according to quarterly reports.</dd>
+              <dt>What I did</dt>
+              <dd>Designed and built a reconciliation system in Django on Oracle: four checks, one after each copy stage, comparing the databases to the last kopeck. When something doesn’t match, the developers get an alert in their chat.</dd>
+              <dt>Key decision</dt>
+              <dd>Twice a day, not real time. A full run took about an hour on an old monolith with millions of new rows a day, and twice a day was enough not to miss anything serious.</dd>
+              <dt>Result</dt>
+              <dd>Developers catch mismatches in time and fix the root cause, most often a copy delay between the databases. Losses fell to near zero, preventing seven-figure (USD) annual losses.</dd>
+            </dl>
+          </article>
+
+          <article class="case">
+            <p class="case-where">Yandex · core billing</p>
+            <h3>An endpoint about 3x faster, without touching the schema</h3>
+            <dl>
+              <dt>Context</dt>
+              <dd>A billing API endpoint used by internal services took minutes to respond. I was asked to find out why.</dd>
+              <dt>What I found</dt>
+              <dd>It ran three almost identical heavy queries by a non-primary key.</dd>
+              <dt>Key decision</dt>
+              <dd>The obvious fix, changing the table’s key, would have broken other critical queries. So I merged the three queries into one instead; the third, with several extra fields, took the most work.</dd>
+              <dt>Result</dt>
+              <dd>The endpoint became about 3x faster.</dd>
+            </dl>
+          </article>
+
+          <article class="case">
+            <p class="case-where">Ashmanov Neural Networks · the only software developer in an ML team</p>
+            <h3>A data platform for training speech recognition</h3>
+            <dl>
+              <dt>Context</dt>
+              <dd>Training data for neural networks was prepared entirely by hand, and that was expensive. There was no system for it.</dd>
+              <dt>What I did</dt>
+              <dd>On my own initiative, built a Python platform (ffmpeg, sox) that slices audio of any quality into word-aligned clips of up to 10 seconds. Options: noise removal, clip length, how strict the alignment is (uncertain clips go to a separate folder), and a timecodes-only mode for labelling.</dd>
+              <dt>Result</dt>
+              <dd>Tens of terabytes of audio in a year. Our speech recognition model was trained only on data the platform prepared. I documented it before leaving, and it kept being used after.</dd>
+              <dt>What I’d do differently</dt>
+              <dd>It ran on my workstation, with data in folders, and hit the memory limit when I ran it in several threads. Today I’d run it on a server and keep the data in a database.</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap grid-2">
+        <div class="prose">
+          <p class="section-label"><b>node 2</b> how I work</p>
+          <h2 id="how-title">Code that other people can run and trust</h2>
+          <p>Most of what I built handles money or data that others depend on. So I care about the parts that make a system safe to hand over: tests, documentation and clear limits on what is automated and what is left to a person.</p>
+        </div>
+        <ul class="principles">
+          <li><span class="k">01</span><div><strong>Tests first</strong><span class="t">On Yandex’s marketing platform the whole team worked test-first. I wrote about 20 of its endpoints and most of its hundreds of integration and functional tests.</span></div></li>
+          <li><span class="k">02</span><div><strong>Documentation teams run systems from</strong><span class="t">I wrote the architecture documentation for the billing platform and the reference docs teams operate the refund and reconciliation systems from.</span></div></li>
+          <li><span class="k">03</span><div><strong>LLM agents, with a human in charge</strong><span class="t">I use Claude Code every day and know where it helps and where it doesn’t. Its output gets reviewed and checked against primary sources before it ships.</span></div></li>
+          <li><span class="k">04</span><div><strong>Algorithms</strong><span class="t">I wrote two algorithms courses, core and advanced, and mentor developers preparing for coding interviews.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="now" aria-labelledby="now-title">
+      <div class="wrap grid-2">
+        <div class="prose">
+          <p class="section-label"><b>node 3</b> now</p>
+          <h2 id="now-title">Head of Content at Shortcut</h2>
+          <p>Since November 2025 I’ve been running technical education at Shortcut, a mentorship platform for software engineers (3,800+ mentees, 80+ active mentors, 43 available courses). It’s a content role, and I run it like engineering.</p>
+          <p>The editorial rules are public: <a href="https://github.com/korovkina/technical-content-standards" rel="noopener">technical-content-standards</a> on GitHub.</p>
+        </div>
+        <ul class="rubrics">
+          <li><strong>Content as code</strong><span>Courses live in a Git repository with pull-request review and automated quality checks, shared by 40 contributors.</span></li>
+          <li><strong>An LLM-driven authoring process</strong><span>Prompts, style rulesets and AI fact-checking against primary sources. With it, a mentor with no content experience wrote two full courses (31 lectures) in about 30 hours.</span></li>
+          <li><strong>An interactive trainer</strong><span>Proposed and launched daily practice with spaced repetition; its questions are generated from the lectures with an LLM.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <p class="section-label"><b>node 4</b> experience</p>
+        <h2 id="experience-title">Experience in brief</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when">Nov 2025 – now</span>
+            <div><strong>Shortcut</strong> · Head of Content (Technical Education), remote
+              <span class="t">Mentorship platform for software engineers.</span></div>
+          </li>
+          <li>
+            <span class="when">Feb 2022 – Apr 2025</span>
+            <div><strong>Yandex</strong> · Backend Developer
+              <span class="t">Core billing platform processing millions of payments a month for Yandex’s advertising, ride-hailing and delivery services. Refund automation, payment reconciliation, endpoints and tests for an ad accounts platform.</span></div>
+          </li>
+          <li>
+            <span class="when">Feb 2019 – Feb 2022</span>
+            <div><strong>Ashmanov Neural Networks</strong> · Software Developer
+              <span class="t">The only software developer in a small team of ML engineers. Training data platform, a benchmark of ~10 Russian speech recognition systems, a PDF data-extraction service for a major energy company.</span></div>
+          </li>
+          <li>
+            <span class="when">2014, 2017</span>
+            <div><strong>RTU MIREA</strong>, Moscow · BSc and MSc in Computer Science</div>
+          </li>
+        </ol>
+        <ul class="meta" aria-label="Skills">
+          <li>Python</li>
+          <li>Django</li>
+          <li>PostgreSQL</li>
+          <li>Oracle</li>
+          <li>RabbitMQ</li>
+          <li>Kafka</li>
+          <li>REST / OpenAPI</li>
+          <li>Protobuf</li>
+          <li>DAG-based pipelines</li>
+          <li>Docker</li>
+          <li>AWS S3</li>
+          <li>Git</li>
+          <li>Linux</li>
+          <li>TDD</li>
+          <li>Claude Code</li>
+          <li>English: IELTS 8.0</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="section-label"><b>node 5</b> contact</p>
+        <h2 id="contact-title">Get in touch</h2>
+        <div class="prose">
+          <p>Based in London, UK, with the right to work in the UK (Spouse visa, no sponsorship needed).</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary btn-fish" href="mailto:tatikorovkina@gmail.com">tatikorovkina@gmail.com</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/korovkina/" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/korovkina" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Tatiana Korovkina</span>
+      <span class="mono">next → None</span>
+    </div>
+  </footer>
+</body>
+</html>
