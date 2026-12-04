@@ -50,7 +50,7 @@ Don't edit the HTML in `articles/` by hand: the next build overwrites it.
 - On a new machine, from the site root: `git clone https://github.com/korovkina/korovkina-course.git course-src`.
 - Build: `python3 -m pip install markdown cryptography` (once), then `python3 tools/build_course.py`. The script rebuilds `course/` and prints the link for students.
 - New key if the link leaks: `python3 tools/build_course.py --new-key` (the old link stops working).
-- Lessons listed under `cards` in `site.toml` (`cards = true` means every lesson of a course) are shown as cards: `split_cards` in the build script cuts the lesson by its headings, `course.js` shows one card per screen, and the reading-progress fish in the header shows the share of cards opened.
+- Lessons listed under `cards` in `site.toml` (`cards = true` means every lesson of a course except practice pages and task statements, which always stay on one page) are shown as cards: `split_cards` in the build script cuts the lesson by its headings, `course.js` shows one card per screen, and the reading-progress fish in the header shows the share of cards opened.
 
 The site doesn't link to the course pages, and search engines are told not to index them.
 

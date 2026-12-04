@@ -360,7 +360,8 @@ def build_course(conf, key, dump):
         pg["body"], pg["toc"] = render_page_md(restore_fences(text, fences))
         pg["cards"] = None
         cards_conf = conf.get("cards", [])
-        if pg["kind"] != "task" and (cards_conf is True or str(pg["path"].relative_to(edu)) in cards_conf):
+        # практики и страницы с условием задач всегда одной страницей
+        if pg["kind"] not in ("task", "practice") and (cards_conf is True or str(pg["path"].relative_to(edu)) in cards_conf):
             pg["cards"] = split_cards(pg["body"])
         pg["mins"] = reading_minutes(restore_fences(re.sub(r"data:[^)]+", "", text), fences))
 
