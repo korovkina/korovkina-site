@@ -105,7 +105,7 @@
               <dt>Context</dt>
               <dd>Advertising payments pass through several stages: pricing with discounts, promotions and virtual money, then copying between two databases. Money was getting lost along the way, millions according to quarterly reports.</dd>
               <dt>What I did</dt>
-              <dd>Designed and built a reconciliation system in Django on Oracle: four checks, one after each copy stage, comparing the databases to the last kopeck. When something doesn’t match, the developers get an alert in their chat.</dd>
+              <dd>Designed and built a reconciliation system in Django on Oracle: four checks, one after each copy stage, comparing the databases down to the smallest unit of currency. When something doesn’t match, the developers get an alert in their chat.</dd>
               <dt>Key decision</dt>
               <dd>Twice a day, not real time. A full run took about an hour on an old monolith with millions of new rows a day, and twice a day was enough not to miss anything serious.</dd>
               <dt>Result</dt>
