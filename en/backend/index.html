@@ -50,7 +50,7 @@
         <p class="eyebrow">Python backend engineer · London, UK</p>
         <h1 class="hello">My name is <span class="name">Tatiana Korovkina</span></h1>
         <p class="lead">
-          For 6+ years I’ve built payment and data-heavy systems in Python: at Yandex’s core billing platform and in a machine learning team at Ashmanov Neural Networks.
+          Software developer with 6+ years of Python backend experience in payments and data-heavy systems: Yandex’s core billing platform and a machine learning team at Ashmanov Neural Networks, where I was the only software developer.
           <span class="muted">You already have my CV. This page shows what’s behind it: the problems, the decisions I made and what I’d do differently.</span>
         </p>
         <div class="actions">
@@ -124,7 +124,7 @@
               <dt>Key decision</dt>
               <dd>The obvious fix, changing the table’s key, would have broken other critical queries. So I merged the three queries into one instead; the third, with several extra fields, took the most work.</dd>
               <dt>Result</dt>
-              <dd>The endpoint became about 3x faster.</dd>
+              <dd>Cutting its database queries from three to one made the endpoint about 3x faster.</dd>
             </dl>
           </article>
 
@@ -169,7 +169,7 @@
           <p>Most of what I built handles money or data that others depend on. So I care about the parts that make a system safe to hand over: tests, documentation and clear limits on what is automated and what is left to a person.</p>
         </div>
         <ul class="principles">
-          <li><span class="k">01</span><div><strong>Tests first</strong><span class="t">On Yandex’s marketing platform the whole team worked test-first. I wrote about 20 of its endpoints and most of its hundreds of integration and functional tests.</span></div></li>
+          <li><span class="k">01</span><div><strong>Tests first</strong><span class="t">At Yandex I wrote about 20 endpoints and most of the hundreds of integration and functional tests, test-first (TDD), for a platform that let advertisers run one campaign across several ad networks, including Facebook and Instagram.</span></div></li>
           <li><span class="k">02</span><div><strong>Documentation teams run systems from</strong><span class="t">I wrote the architecture documentation for the billing platform and the reference docs teams operate the refund and reconciliation systems from.</span></div></li>
           <li><span class="k">03</span><div><strong>LLM agents, with a human in charge</strong><span class="t">I use Claude Code every day and know where it helps and where it doesn’t. Its output gets reviewed and checked against primary sources before it ships.</span></div></li>
           <li><span class="k">04</span><div><strong>Algorithms</strong><span class="t">I wrote two algorithms courses, core and advanced, and mentor developers preparing for coding interviews.</span></div></li>
@@ -182,12 +182,13 @@
         <div class="prose">
           <p class="section-label"><b>node 3</b> now</p>
           <h2 id="now-title">Head of Content at Shortcut</h2>
-          <p>Since November 2025 I’ve been running technical education at Shortcut, a mentorship platform for software engineers (3,800+ mentees, 80+ active mentors, 43 available courses). It’s a content role, and I run it like engineering.</p>
+          <p>Since November 2025 I’ve been running technical education at Shortcut, a mentorship platform for software engineers (3,800+ mentees, 80+ active mentors, 43 available courses). Alongside content work, I build backend features for the platform and use LLM agents (Claude Code) daily.</p>
           <p>The editorial rules are public: <a href="https://github.com/korovkina/technical-content-standards" rel="noopener">technical-content-standards</a> on GitHub.</p>
         </div>
         <ul class="rubrics">
-          <li><strong>Content as code</strong><span>Courses live in a Git repository with pull-request review and automated quality checks, shared by 40 contributors.</span></li>
-          <li><strong>An LLM-driven authoring process</strong><span>Prompts, style rulesets and AI fact-checking against primary sources. With it, a mentor with no content experience wrote two full courses (31 lectures) in about 30 hours.</span></li>
+          <li><strong>Backend features</strong><span>Python, Django, PostgreSQL. Some on my own initiative: user time zones, components of the learning mechanics and analytics dashboards.</span></li>
+          <li><strong>Content as code</strong><span>I manage all course content like a codebase: in Git, with pull-request review and automated format checks, shared by 40 contributors.</span></li>
+          <li><strong>An end-to-end authoring process</strong><span>Built the process for creating learning materials and packaged it as an authoring guide with reusable instructions for LLM tools. With it, a mentor with no content experience wrote two full courses (31 lectures) in about 30 hours. Used across 25 published courses taught by 24 mentors.</span></li>
           <li><strong>An interactive trainer</strong><span>Proposed and launched daily practice with spaced repetition; its questions are generated from the lectures with an LLM.</span></li>
         </ul>
       </div>
@@ -201,17 +202,17 @@
           <li>
             <span class="when">Nov 2025 – now</span>
             <div><strong>Shortcut</strong> · Head of Content (Technical Education), remote
-              <span class="t">Mentorship platform for software engineers.</span></div>
+              <span class="t">Mentorship platform for software engineers. Course content and authoring process, plus backend features (Python, Django, PostgreSQL).</span></div>
           </li>
           <li>
             <span class="when">Feb 2022 – Apr 2025</span>
             <div><strong>Yandex</strong> · Backend Developer
-              <span class="t">Core billing platform processing millions of payments a month for Yandex’s advertising, ride-hailing and delivery services. Refund automation, payment reconciliation, endpoints and tests for an ad accounts platform.</span></div>
+              <span class="t">Core billing platform processing millions of payments a month for Yandex’s advertising, ride-hailing and delivery services. Refund automation, payment reconciliation, endpoints and tests for a platform that let advertisers run one campaign across several ad networks.</span></div>
           </li>
           <li>
             <span class="when">Feb 2019 – Feb 2022</span>
             <div><strong>Ashmanov Neural Networks</strong> · Software Developer
-              <span class="t">The only software developer in a small team of ML engineers. Training data platform, a benchmark of ~10 Russian speech recognition systems, a PDF data-extraction service for a major energy company.</span></div>
+              <span class="t">The only software developer in a small team of ML engineers. Training data platform, a benchmark of ~10 Russian-language speech recognition systems (including Google’s, Microsoft’s and Amazon’s) that set the team’s improvement priorities, a PDF data-extraction (OCR) service for a major energy company, built in about 20 hours.</span></div>
           </li>
           <li>
             <span class="when">2014, 2017</span>
@@ -227,7 +228,10 @@
           <li>Kafka</li>
           <li>REST / OpenAPI</li>
           <li>Protobuf</li>
+          <li>Microservices</li>
           <li>DAG-based pipelines</li>
+          <li>Data quality checks</li>
+          <li>ffmpeg / sox</li>
           <li>Docker</li>
           <li>AWS S3</li>
           <li>Git</li>
@@ -235,6 +239,7 @@
           <li>TDD</li>
           <li>Claude Code</li>
           <li>English: IELTS 8.0</li>
+          <li>Russian: native</li>
         </ul>
       </div>
     </section>
