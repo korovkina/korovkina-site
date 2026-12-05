@@ -91,6 +91,15 @@ Paris</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>person = {&quot;name&quot;: &quot;Alice&quot;, &quot;age&quot;: 25, &quot;city&quot;: &quot;Paris&quot;}
+print(person[&quot;name&quot;])
+print(person[&quot;city&quot;])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="dicts/2" aria-labelledby="task-2-title">
@@ -115,6 +124,16 @@ Paris</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>person = {&quot;name&quot;: &quot;Bob&quot;, &quot;age&quot;: 30}
+person[&quot;age&quot;] = 31
+person[&quot;city&quot;] = &quot;London&quot;
+print(person)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="dicts/3" aria-labelledby="task-3-title">
@@ -140,6 +159,16 @@ Paris</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>student = {&quot;name&quot;: &quot;Kate&quot;, &quot;grade&quot;: &quot;A&quot;}
+student[&quot;age&quot;] = 18
+del student[&quot;grade&quot;]
+print(student)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="dicts/4" aria-labelledby="task-4-title">
@@ -168,6 +197,19 @@ keys = [&quot;login&quot;, &quot;email&quot;]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>info = {&quot;login&quot;: &quot;user123&quot;, &quot;password&quot;: &quot;qwerty&quot;}
+keys = [&quot;login&quot;, &quot;email&quot;]
+for key in keys:
+    if key in info:
+        print(info[key])
+    else:
+        print(&quot;Нет такого ключа.&quot;)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="dicts/5" aria-labelledby="task-5-title">
@@ -195,6 +237,15 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>scores = {&quot;Alice&quot;: 90, &quot;Bob&quot;: 75, &quot;Charlie&quot;: 82}
+for name, score in scores.items():
+    print(f&quot;{name} → {score}&quot;)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="dicts/6" aria-labelledby="task-6-title">
@@ -220,6 +271,14 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = {&quot;a&quot;: 3, &quot;b&quot;: 7, &quot;c&quot;: 2}
+print(sum(nums.values()))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="dicts/7" aria-labelledby="task-7-title">
@@ -245,6 +304,17 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>colors = {&quot;red&quot;: &quot;#FF0000&quot;, &quot;green&quot;: &quot;#00FF00&quot;, &quot;blue&quot;: &quot;#0000FF&quot;}
+reversed_colors = {}
+for name, code in colors.items():
+    reversed_colors[code] = name
+print(reversed_colors)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="dicts/8" aria-labelledby="task-8-title">
@@ -270,6 +340,17 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>word = &quot;banana&quot;
+freq = {}
+for letter in word:
+    freq[letter] = freq.get(letter, 0) + 1
+print(freq)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="dicts/9" aria-labelledby="task-9-title">
@@ -300,6 +381,18 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>students = {
+    &quot;Alice&quot;: {&quot;age&quot;: 20, &quot;grade&quot;: &quot;A&quot;},
+    &quot;Bob&quot;: {&quot;age&quot;: 22, &quot;grade&quot;: &quot;B&quot;}
+}
+bob = students[&quot;Bob&quot;]
+print(bob[&quot;age&quot;], bob[&quot;grade&quot;])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="dicts/10" aria-labelledby="task-10-title">
@@ -325,6 +418,15 @@ Charlie → 82</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>product = {&quot;name&quot;: &quot;Laptop&quot;, &quot;price&quot;: 1200, &quot;brand&quot;: &quot;Dell&quot;}
+print(f&quot;Товар: {product[&#x27;name&#x27;]} ({product[&#x27;brand&#x27;]})&quot;)
+print(f&quot;Цена: {product[&#x27;price&#x27;]}$&quot;)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

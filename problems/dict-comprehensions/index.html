@@ -92,6 +92,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 3, 4]
+
+squares = {n: n ** 2 for n in nums}
+print(squares)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="dict-comprehensions/2" aria-labelledby="task-2-title">
@@ -116,6 +126,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;cat&quot;, &quot;banana&quot;, &quot;hi&quot;]
+
+lengths = {w: len(w) for w in words}
+print(lengths)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="dict-comprehensions/3" aria-labelledby="task-3-title">
@@ -141,6 +161,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>d = {&quot;a&quot;: 1, &quot;b&quot;: 4, &quot;c&quot;: 7, &quot;d&quot;: 8}
+
+even = {k: v for k, v in d.items() if v % 2 == 0}
+print(even)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="dict-comprehensions/4" aria-labelledby="task-4-title">
@@ -166,6 +196,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>cities = {&quot;russia&quot;: &quot;Moscow&quot;, &quot;france&quot;: &quot;Paris&quot;}
+
+upper_keys = {k.upper(): v for k, v in cities.items()}
+print(upper_keys)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="dict-comprehensions/5" aria-labelledby="task-5-title">
@@ -191,6 +231,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>data = {&quot;a&quot;: 1, &quot;b&quot;: &quot;hello&quot;, &quot;c&quot;: &quot;python&quot;, &quot;d&quot;: 3}
+
+only_str = {k: v for k, v in data.items() if isinstance(v, str)}
+print(only_str)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="dict-comprehensions/6" aria-labelledby="task-6-title">
@@ -215,6 +265,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>d = {&quot;cat&quot;: 3, &quot;dog&quot;: 5, &quot;bird&quot;: 2}
+
+swapped = {v: k for k, v in d.items()}
+print(swapped)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="dict-comprehensions/7" aria-labelledby="task-7-title">
@@ -239,6 +299,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;apple&quot;, &quot;cat&quot;, &quot;dog&quot;, &quot;banana&quot;]
+
+first_letters = {w: w[0] for w in words}
+print(first_letters)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="dict-comprehensions/8" aria-labelledby="task-8-title">
@@ -263,6 +333,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [3, 15, 8, 20, 11]
+
+squares = {n: n ** 2 for n in nums if n &gt; 10}
+print(squares)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="dict-comprehensions/9" aria-labelledby="task-9-title">
@@ -295,6 +375,20 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>users = {
+    &quot;anna&quot;: {&quot;age&quot;: 14, &quot;city&quot;: &quot;Moscow&quot;},
+    &quot;ivan&quot;: {&quot;age&quot;: 15, &quot;city&quot;: &quot;SPB&quot;},
+    &quot;olga&quot;: {&quot;age&quot;: 14, &quot;city&quot;: &quot;Kazan&quot;}
+}
+
+cities = {name: info[&quot;city&quot;] for name, info in users.items()}
+print(cities)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="dict-comprehensions/10" aria-labelledby="task-10-title">
@@ -330,6 +424,26 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>sales = [
+    {&quot;manager&quot;: &quot;Anna&quot;, &quot;items&quot;: {&quot;pen&quot;: 4, &quot;notebook&quot;: 2, &quot;pencil&quot;: 10}},
+    {&quot;manager&quot;: &quot;Olga&quot;, &quot;items&quot;: {&quot;pen&quot;: 1, &quot;folder&quot;: 5}},
+    {&quot;manager&quot;: &quot;Ivan&quot;, &quot;items&quot;: {&quot;notebook&quot;: 7, &quot;pencil&quot;: 3, &quot;pen&quot;: 2}},
+    {&quot;manager&quot;: &quot;Egor&quot;, &quot;items&quot;: {&quot;pencil&quot;: 6, &quot;folder&quot;: 2}},
+]
+
+popular = {item for sale in sales for item, count in sale[&quot;items&quot;].items() if count &gt;= 5}
+
+totals = {
+    sale[&quot;manager&quot;]: sum(count for item, count in sale[&quot;items&quot;].items() if item in popular)
+    for sale in sales
+}
+print(totals)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

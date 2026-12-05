@@ -93,6 +93,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [10, 20, 30, 40]
+
+for i in range(len(nums) - 1):
+    print(nums[i], nums[i + 1])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="two-pointers/2" aria-labelledby="task-2-title">
@@ -120,6 +130,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [10, 20, 30, 40]
+
+for i in range(1, len(nums)):
+    print(nums[i], nums[i - 1])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="two-pointers/3" aria-labelledby="task-3-title">
@@ -146,6 +166,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 3, 4, 5]
+
+for i in range(len(nums) - 2):
+    print(nums[i], nums[i + 2])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="two-pointers/4" aria-labelledby="task-4-title">
@@ -170,6 +200,19 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 2, 3, 4, 4, 5]
+
+result = []
+for i in range(len(nums) - 1):
+    if nums[i] == nums[i + 1]:
+        result.append(nums[i])
+print(result)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="two-pointers/5" aria-labelledby="task-5-title">
@@ -198,6 +241,28 @@ b = [5, 3, 4, 2, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>a = [9, 7, 7, 4, 1]
+b = [5, 3, 4, 2, 1]
+
+found = False
+for i in range(len(a) - 1):
+    if a[i] &lt; a[i + 1]:
+        found = True
+        break
+print(found)
+
+found = False
+for i in range(len(b) - 1):
+    if b[i] &lt; b[i + 1]:
+        found = True
+        break
+print(found)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="two-pointers/6" aria-labelledby="task-6-title">
@@ -222,6 +287,18 @@ b = [5, 3, 4, 2, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [10, 15, 18, 30]
+
+diffs = []
+for i in range(len(nums) - 1):
+    diffs.append(nums[i + 1] - nums[i])
+print(diffs)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="two-pointers/7" aria-labelledby="task-7-title">
@@ -250,6 +327,28 @@ b = [1, 2, 2, 3, 4]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>a = [1, 2, 3, 4, 5]
+b = [1, 2, 2, 3, 4]
+
+is_growing = True
+for i in range(len(a) - 1):
+    if a[i] &gt;= a[i + 1]:
+        is_growing = False
+        break
+print(is_growing)
+
+is_growing = True
+for i in range(len(b) - 1):
+    if b[i] &gt;= b[i + 1]:
+        is_growing = False
+        break
+print(is_growing)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="two-pointers/8" aria-labelledby="task-8-title">
@@ -276,6 +375,20 @@ b = [1, 2, 2, 3, 4]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 3, 4, 5]
+
+left = 0
+right = len(nums) - 1
+while left &lt; right:
+    print(nums[left], nums[right])
+    left += 1
+    right -= 1</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="two-pointers/9" aria-labelledby="task-9-title">
@@ -303,6 +416,25 @@ abba True</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;level&quot;, &quot;python&quot;, &quot;abba&quot;]
+
+for word in words:
+    left = 0
+    right = len(word) - 1
+    is_palindrome = True
+    while left &lt; right:
+        if word[left] != word[right]:
+            is_palindrome = False
+            break
+        left += 1
+        right -= 1
+    print(word, is_palindrome)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="two-pointers/10" aria-labelledby="task-10-title">
@@ -331,6 +463,30 @@ target = 10
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 3, 4, 6, 8]
+target = 10
+
+left = 0
+right = len(nums) - 1
+found = False
+while left &lt; right:
+    total = nums[left] + nums[right]
+    if total == target:
+        print(nums[left], nums[right])
+        found = True
+        break
+    elif total &lt; target:
+        left += 1
+    else:
+        right -= 1
+if not found:
+    print(None)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

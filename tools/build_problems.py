@@ -23,6 +23,11 @@
 В конце файла после строки «# ===== Решения» можно хранить свои решения в комментариях:
 сборка их отрезает, на сайт они не попадают.
 
+Примеры решений, которые ученик видит после того, как решил задачу сам, лежат отдельно:
+content/problems/solutions/<файл сборника>, блоки «# ===== N» (формат и проверка —
+tools/check_solutions.py). В странице решение спрятано в <template>, problems.js показывает его,
+когда задача решена.
+
 Код задач запускается прямо в браузере: Python (Pyodide) лежит в pyodide/<версия>/,
 страница — problems.js, сам запуск — в отдельном потоке problems/worker.js.
 """
@@ -57,6 +62,19 @@ def plural(n, one, few, many):
 
 
 SOLUTIONS_MARK = "# ===== Решения"
+SOL = SRC / "solutions"
+SOL_BLOCK = re.compile(r"^# ===== (\d+)[ \t]*$", re.M)
+
+
+def solutions_of(file):
+    """Примеры решений к сборнику: {номер задачи: код}. Файла нет — решений нет."""
+    path = SOL / file
+    if not path.exists():
+        return {}
+    text = path.read_text()
+    marks = list(SOL_BLOCK.finditer(text))
+    return {int(m.group(1)): text[m.end():nxt.start() if nxt else len(text)].strip("\n")
+            for m, nxt in zip(marks, marks[1:] + [None])}
 
 
 def split_source(text):
@@ -200,7 +218,20 @@ def render_statement(lines):
     return "\n".join(out)
 
 
-def render_task(slug, t):
+def render_solution(code):
+    """Пример решения: прячется в <template>, problems.js показывает его, когда задача решена."""
+    if not code:
+        return ""
+    return f"""<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>{html.escape(code)}</code></pre>
+  </div>
+</details></template>"""
+
+
+def render_task(slug, t, solution=None):
     tid = f"task-{t['num']}"
     parts = [f'<section class="task" id="{tid}" data-task="{slug}/{t["num"]}" aria-labelledby="{tid}-title">',
              f'<h2 id="{tid}-title"><span class="task-num">{t["num"]}.</span> {html.escape(t["title"])}</h2>',
@@ -229,6 +260,7 @@ def render_task(slug, t):
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+{render_solution(solution)}
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>""")
     return "\n".join(parts)
@@ -246,6 +278,7 @@ def build_collection(c):
     lead = " ".join(l.strip() for l in lead.split("\n"))
     docs = [("\n".join(lines[first_task:]), first_code)] + pairs[1:]
     tasks = [parse_task(d, code) for d, code in docs]
+    solutions = solutions_of(c["file"])
 
     toc = "".join(f'<li><a href="#task-{t["num"]}">{t["num"]}. {html.escape(t["title"])}</a></li>' for t in tasks)
     page = head(f'{c["title"]} — задачи по Python — Татьяна Коровкина', c["description"],
@@ -270,7 +303,7 @@ def build_collection(c):
       <article class="article-body">
 {render_intro(intro)}
 <aside class="note runner-note" hidden><p class="note-label">Как решать</p><p>Код запускается прямо в браузере, вывод сразу сравнивается с ожидаемым, а решения сохраняются в этом браузере. При первом запуске загрузится Python — около 13 МБ.</p></aside>
-{chr(10).join(render_task(c["slug"], t) for t in tasks)}
+{chr(10).join(render_task(c["slug"], t, solutions.get(t["num"])) for t in tasks)}
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">
   <p class="eyebrow">{len(tasks)} из {len(tasks)}</p>
   <h2 id="finale-title">Все задачи решены!</h2>

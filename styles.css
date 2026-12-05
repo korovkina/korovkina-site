@@ -657,6 +657,11 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); line-height: 1.15; }
 .card-toc a[aria-current] { color: var(--accent); font-weight: 500; }
 .card-toc a[aria-current]::before { content: "▸ "; }
 
+/* пример решения под решённой задачей (problems.js) */
+.task-solution-box { margin-top: 16px; }
+.solution-note { margin: 14px 0 10px; font-size: 0.9375rem; color: var(--muted); }
+.solution-code { margin: 0; }
+
 /* задачи по Python (/problems/): условие, ожидаемый вывод и редактор с запуском кода (problems.js) */
 .task { margin-top: 56px; padding-top: 8px; scroll-margin-top: 16px; }
 .task + .task { border-top: 1px solid var(--line); padding-top: 40px; }

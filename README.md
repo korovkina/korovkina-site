@@ -62,6 +62,7 @@ The public section `korovkina.uk/problems/` with collections of exercises. Solut
 2. Add the collection to `content/problems/problems.toml`: slug (address), file, title, description.
 3. From the site root: `python3 tools/build_problems.py --from ~/Documents/ShortcutEdu/issues` takes the latest collections from that folder and builds the pages. Keep your own solutions at the end of the file after the line `# ===== Решения`: they are cut off when the file is copied into the repository and never reach GitHub. Without `--from`, the script rebuilds what is already in `content/problems/`.
 4. Add the new address to the `data-pages` list in `404.html`.
+5. A sample solution for each task lives in `content/problems/solutions/<collection file>`, in `# ===== N` blocks (a full program with the starter data). Visitors see it under a task only after they solve the task themselves. To check all samples, run `python3 tools/check_solutions.py`: it runs each one and compares the output with the expected one.
 
 Output is compared with the expected one ignoring trailing spaces; `defaultdict(<class …>, {…})` and `Counter({…})` count as a plain dict `{…}` (key order doesn't matter for `Counter`, since it prints keys by descending count). Solutions and "solved" marks are stored only in the visitor's browser. Each solved task adds a fish to the aquarium under the task list; when all tasks are solved, a postcard appears at the bottom of the page (drawn in the browser; it can be downloaded or sent via "Share"). The home page doesn't link to this section yet.
 

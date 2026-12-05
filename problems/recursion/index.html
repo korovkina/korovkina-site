@@ -97,6 +97,20 @@ print_numbers(5)
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def print_numbers(n):
+    if n == 0:
+        return
+    print_numbers(n - 1)
+    print(n)
+
+
+print_numbers(5)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="recursion/2" aria-labelledby="task-2-title">
@@ -127,6 +141,20 @@ reverse_numbers(5)
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def reverse_numbers(n):
+    if n == 0:
+        return
+    print(n)
+    reverse_numbers(n - 1)
+
+
+reverse_numbers(5)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="recursion/3" aria-labelledby="task-3-title">
@@ -157,6 +185,21 @@ print(sum_n(100))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def sum_n(n):
+    if n == 0:
+        return 0
+    return n + sum_n(n - 1)
+
+
+print(sum_n(5))
+print(sum_n(1))
+print(sum_n(100))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="recursion/4" aria-labelledby="task-4-title">
@@ -186,6 +229,20 @@ print(digit_sum(7))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def digit_sum(n):
+    if n == 0:
+        return 0
+    return n % 10 + digit_sum(n // 10)
+
+
+print(digit_sum(483))
+print(digit_sum(7))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="recursion/5" aria-labelledby="task-5-title">
@@ -217,6 +274,21 @@ print(count_digits(0))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def count_digits(n):
+    if n &lt; 10:
+        return 1
+    return 1 + count_digits(n // 10)
+
+
+print(count_digits(5821))
+print(count_digits(7))
+print(count_digits(0))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="recursion/6" aria-labelledby="task-6-title">
@@ -246,6 +318,20 @@ print(reverse_string(&quot;рыба&quot;))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def reverse_string(s):
+    if s == &quot;&quot;:
+        return &quot;&quot;
+    return reverse_string(s[1:]) + s[0]
+
+
+print(reverse_string(&quot;python&quot;))
+print(reverse_string(&quot;рыба&quot;))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="recursion/7" aria-labelledby="task-7-title">
@@ -277,6 +363,23 @@ print(is_palindrome(&quot;abba&quot;))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def is_palindrome(s):
+    if len(s) &lt; 2:
+        return True
+    if s[0] != s[-1]:
+        return False
+    return is_palindrome(s[1:-1])
+
+
+print(is_palindrome(&quot;level&quot;))
+print(is_palindrome(&quot;python&quot;))
+print(is_palindrome(&quot;abba&quot;))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="recursion/8" aria-labelledby="task-8-title">
@@ -306,6 +409,23 @@ print(find_max([-4, -9, -1]))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def find_max(arr):
+    if len(arr) == 1:
+        return arr[0]
+    rest = find_max(arr[1:])
+    if arr[0] &gt; rest:
+        return arr[0]
+    return rest
+
+
+print(find_max([3, 8, 2, 11, 5]))
+print(find_max([-4, -9, -1]))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="recursion/9" aria-labelledby="task-9-title">
@@ -337,6 +457,25 @@ print(count_elements([[[]], 7]))
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>def count_elements(arr):
+    count = 0
+    for x in arr:
+        if isinstance(x, list):
+            count += count_elements(x)
+        else:
+            count += 1
+    return count
+
+
+print(count_elements([1, [2, 3], [4, [5, 6]]]))
+print(count_elements([]))
+print(count_elements([[[]], 7]))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="recursion/10" aria-labelledby="task-10-title">
@@ -387,6 +526,32 @@ print_paths(files)
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>files = {
+    &quot;documents&quot;: {
+        &quot;notes.txt&quot;: None,
+        &quot;school&quot;: {
+            &quot;math.txt&quot;: None
+        }
+    },
+    &quot;photo.jpg&quot;: None
+}
+
+
+def print_paths(tree, prefix=&quot;&quot;):
+    for name, value in tree.items():
+        if value is None:
+            print(prefix + name)
+        else:
+            print_paths(value, prefix + name + &quot;/&quot;)
+
+
+print_paths(files)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

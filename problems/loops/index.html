@@ -95,6 +95,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [3, 7, 2, 9, 4]
+
+for n in nums:
+    print(n, n ** 2)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="loops/2" aria-labelledby="task-2-title">
@@ -126,6 +136,21 @@ n
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>s = &quot;Python&quot;
+
+vowels = &quot;aeiou&quot;
+count = 0
+for ch in s:
+    print(ch)
+    if ch.lower() in vowels:
+        count += 1
+print(count)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="loops/3" aria-labelledby="task-3-title">
@@ -153,6 +178,16 @@ Olga got 5</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>grades = {&quot;Anna&quot;: 5, &quot;Ivan&quot;: 4, &quot;Olga&quot;: 5}
+
+for name, grade in grades.items():
+    print(f&quot;{name} got {grade}&quot;)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="loops/4" aria-labelledby="task-4-title">
@@ -179,6 +214,20 @@ Olga got 5</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>for i in range(10, 21):
+    print(i, end=&quot; &quot;)
+print()
+
+for i in range(10, 21):
+    if i % 3 == 0:
+        print(i, end=&quot; &quot;)
+print()</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="loops/5" aria-labelledby="task-5-title">
@@ -206,6 +255,16 @@ Olga got 5</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>fruits = [&quot;apple&quot;, &quot;banana&quot;, &quot;cherry&quot;]
+
+for i, fruit in enumerate(fruits):
+    print(f&quot;{i}: {fruit}&quot;)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="loops/6" aria-labelledby="task-6-title">
@@ -234,6 +293,16 @@ RED</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>colors = {&quot;red&quot;, &quot;blue&quot;, &quot;green&quot;}
+
+for color in sorted(colors):
+    print(color.upper())</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="loops/7" aria-labelledby="task-7-title">
@@ -264,6 +333,23 @@ RED</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>temps = (18, 22, 19, 25, 21)
+
+biggest = temps[0]
+for t in temps:
+    if t &gt; biggest:
+        biggest = t
+print(biggest)
+
+for t in temps:
+    if t &gt; 20:
+        print(t)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="loops/8" aria-labelledby="task-8-title">
@@ -291,6 +377,16 @@ RED</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>points = [(2, 3), (5, 7), (1, 4)]
+
+for x, y in points:
+    print(x + y)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

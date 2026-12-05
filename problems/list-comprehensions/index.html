@@ -92,6 +92,16 @@ print([i for i in range(50) if i % 2 == 0])     — чётные числа от
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [-3, 5, 0, 12, -7, 9, -1]
+
+positive = [n for n in nums if n &gt; 0]
+print(positive)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="list-comprehensions/2" aria-labelledby="task-2-title">
@@ -116,6 +126,16 @@ print([i for i in range(50) if i % 2 == 0])     — чётные числа от
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = list(range(1, 21))
+
+squares = [n ** 2 for n in nums if n % 2 == 0]
+print(squares)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="list-comprehensions/3" aria-labelledby="task-3-title">
@@ -141,6 +161,16 @@ print([i for i in range(50) if i % 2 == 0])     — чётные числа от
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;hi&quot;, &quot;cat3&quot;, &quot;dog&quot;, &quot;7up&quot;, &quot;apple2&quot;]
+
+no_digits = [w for w in words if w.isalpha()]
+print(no_digits)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="list-comprehensions/4" aria-labelledby="task-4-title">
@@ -166,6 +196,16 @@ print([i for i in range(50) if i % 2 == 0])     — чётные числа от
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>lines = [&quot;hello&quot;, &quot;&quot;, &quot;world&quot;, &quot; &quot;, &quot;python&quot;, &quot;&quot;]
+
+non_empty = [line for line in lines if line.strip() != &quot;&quot;]
+print(non_empty)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="list-comprehensions/5" aria-labelledby="task-5-title">
@@ -189,6 +229,15 @@ print([i for i in range(50) if i % 2 == 0])     — чётные числа от
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>result = [n for n in range(1, 101)
+          if (n % 3 == 0 or n % 5 == 0) and n % 15 != 0]
+print(result)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="list-comprehensions/6" aria-labelledby="task-6-title">
@@ -216,6 +265,17 @@ b = [10, 20, 30, 40, 50]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>a = [1, 2, 3, 4, 5]
+b = [10, 20, 30, 40, 50]
+
+pairs = [(x, y) for x, y in zip(a, b) if x % 2 == 1 and y &gt; 20]
+print(pairs)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="list-comprehensions/7" aria-labelledby="task-7-title">
@@ -241,6 +301,17 @@ b = [10, 20, 30, 40, 50]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;cat&quot;, &quot;elephant&quot;, &quot;dog&quot;, &quot;hippopotamus&quot;, &quot;ant&quot;, &quot;tiger&quot;]
+
+average = sum(len(w) for w in words) / len(words)
+long_words = [w for w in words if len(w) &gt; average]
+print(long_words)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="list-comprehensions/8" aria-labelledby="task-8-title">
@@ -266,6 +337,16 @@ b = [10, 20, 30, 40, 50]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>raw = [&quot;10&quot;, &quot;abc&quot;, &quot;25&quot;, &quot;-3&quot;, &quot;4.5&quot;, &quot;0&quot;]
+
+ints = [int(s) for s in raw if s.lstrip(&quot;-&quot;).isdigit()]
+print(ints)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="list-comprehensions/9" aria-labelledby="task-9-title">
@@ -290,6 +371,16 @@ b = [10, 20, 30, 40, 50]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [1, 2, 3, 4, 5]
+
+pairs = [(a, b) for a in nums for b in nums if (a + b) % 2 == 0]
+print(pairs)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="list-comprehensions/10" aria-labelledby="task-10-title">
@@ -315,6 +406,16 @@ b = [10, 20, 30, 40, 50]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>text = &quot;happy little bunny is hopping across a green valley&quot;
+
+doubled = [w for w in text.split() if any(c1 == c2 for c1, c2 in zip(w, w[1:]))]
+print(doubled)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

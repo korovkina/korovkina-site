@@ -93,6 +93,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>names = [&quot;  alice&quot;, &quot;BOB &quot;, &quot;  charlie  &quot;]
+
+result = [name.strip().capitalize() for name in names]
+print(result)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-2" data-task="mixed/2" aria-labelledby="task-2-title">
@@ -118,6 +128,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>sentence = &quot;Python is a great language&quot;
+
+lengths = {word: len(word) for word in sentence.split()}
+print(lengths)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-3" data-task="mixed/3" aria-labelledby="task-3-title">
@@ -143,6 +163,16 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>nums = [3, 8, 1, 6, 5, 4]
+
+squares = [n * n for n in nums if n % 2 == 0]
+print(sorted(squares, reverse=True))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-4" data-task="mixed/4" aria-labelledby="task-4-title">
@@ -168,6 +198,19 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>full_names = [&quot;Ivan Petrov&quot;, &quot;Anna Smirnova&quot;, &quot;Oleg Ivanov&quot;]
+
+initials = []
+for full_name in full_names:
+    first, last = full_name.split()
+    initials.append(first[0] + &quot;.&quot; + last[0] + &quot;.&quot;)
+print(initials)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-5" data-task="mixed/5" aria-labelledby="task-5-title">
@@ -195,6 +238,18 @@
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>stock = {&quot;apple&quot;: 5, &quot;banana&quot;: 0, &quot;cherry&quot;: 12, &quot;plum&quot;: 0}
+
+out_of_stock = [name for name, count in stock.items() if count == 0]
+in_stock = {name: count for name, count in stock.items() if count &gt; 0}
+print(out_of_stock)
+print(in_stock)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-6" data-task="mixed/6" aria-labelledby="task-6-title">
@@ -222,6 +277,17 @@ bag</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>prices = {&quot;book&quot;: 400, &quot;pen&quot;: 50, &quot;bag&quot;: 1200}
+
+discounted = {name: round(price * 0.9) for name, price in prices.items()}
+print(discounted)
+print(max(discounted, key=discounted.get))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-7" data-task="mixed/7" aria-labelledby="task-7-title">
@@ -247,6 +313,16 @@ bag</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>words = [&quot;level&quot;, &quot;Python&quot;, &quot;Anna&quot;, &quot;radar&quot;, &quot;code&quot;]
+
+palindromes = [w for w in words if w.lower() == w.lower()[::-1]]
+print(palindromes)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-8" data-task="mixed/8" aria-labelledby="task-8-title">
@@ -275,6 +351,16 @@ b = [3, 4, 5, 6, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>a = [1, 2, 3, 4]
+b = [3, 4, 5, 6, 1]
+
+print(list(dict.fromkeys(a + b)))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-9" data-task="mixed/9" aria-labelledby="task-9-title">
@@ -301,6 +387,19 @@ b = [3, 4, 5, 6, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>config = &quot;host=localhost;port=8080;debug=true&quot;
+
+settings = {}
+for pair in config.split(&quot;;&quot;):
+    key, value = pair.split(&quot;=&quot;)
+    settings[key] = value
+print(settings)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-10" data-task="mixed/10" aria-labelledby="task-10-title">
@@ -326,6 +425,21 @@ b = [3, 4, 5, 6, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>emails = [&quot;anna@gmail.com&quot;, &quot;oleg@yandex.ru&quot;, &quot;ivan@gmail.com&quot;, &quot;kate@mail.ru&quot;]
+
+by_domain = {}
+for email in emails:
+    login, domain = email.split(&quot;@&quot;)
+    if domain not in by_domain:
+        by_domain[domain] = []
+    by_domain[domain].append(login)
+print(by_domain)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-11" data-task="mixed/11" aria-labelledby="task-11-title">
@@ -353,6 +467,18 @@ b = [3, 4, 5, 6, 1]
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>grades = {&quot;Anna&quot;: [5, 4, 5], &quot;Oleg&quot;: [3, 4, 3], &quot;Kate&quot;: [5, 5, 5]}
+
+averages = {name: round(sum(marks) / len(marks), 2) for name, marks in grades.items()}
+print(averages)
+best = sorted(name for name, avg in averages.items() if avg &gt;= 4.5)
+print(best)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-12" data-task="mixed/12" aria-labelledby="task-12-title">
@@ -379,6 +505,20 @@ the 3</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>text = &quot;the cat and the dog and the bird&quot;
+
+counts = {}
+for word in text.split():
+    counts[word] = counts.get(word, 0) + 1
+print(counts)
+top = max(counts, key=counts.get)
+print(top, counts[top])</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-13" data-task="mixed/13" aria-labelledby="task-13-title">
@@ -404,6 +544,16 @@ the 3</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>title = &quot;  Как решать задачи на окна?!  &quot;
+
+clean = &quot;&quot;.join(ch for ch in title.lower() if ch.isalnum() or ch == &quot; &quot;)
+print(&quot;-&quot;.join(clean.split()))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-14" data-task="mixed/14" aria-labelledby="task-14-title">
@@ -431,6 +581,17 @@ the 3</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>matrix = [[1, 2, 3],
+          [4, 5, 6]]
+
+transposed = [[row[j] for row in matrix] for j in range(len(matrix[0]))]
+print(transposed)</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="task" id="task-15" data-task="mixed/15" aria-labelledby="task-15-title">
@@ -466,6 +627,22 @@ MILK, EGGS</code></pre>
     <pre class="runner-out"><code></code></pre>
   </div>
 </div>
+<template class="task-solution"><details class="spoiler task-solution-box">
+  <summary>Пример решения</summary>
+  <div class="spoiler-body">
+    <p class="solution-note">Это один из вариантов, а не единственно правильный. Если ваш код выводит то же самое, он тоже верный.</p>
+    <pre class="solution-code"><code>cart = [
+    {&quot;name&quot;: &quot;milk&quot;, &quot;price&quot;: 90, &quot;qty&quot;: 2},
+    {&quot;name&quot;: &quot;bread&quot;, &quot;price&quot;: 60, &quot;qty&quot;: 1},
+    {&quot;name&quot;: &quot;eggs&quot;, &quot;price&quot;: 120, &quot;qty&quot;: 3},
+]
+
+total = sum(item[&quot;price&quot;] * item[&quot;qty&quot;] for item in cart)
+print(total)
+many = [item[&quot;name&quot;].upper() for item in cart if item[&quot;qty&quot;] &gt; 1]
+print(&quot;, &quot;.join(many))</code></pre>
+  </div>
+</details></template>
 <noscript><p class="runner-off">Чтобы запускать код прямо на странице, включите JavaScript.</p></noscript>
 </section>
 <section class="finale" id="finale" hidden aria-labelledby="finale-title">

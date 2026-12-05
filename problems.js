@@ -220,6 +220,13 @@
     var link = document.querySelector('.task-toc a[href="#' + t.el.id + '"]');
     if (link) link.parentNode.classList.toggle("is-solved", on);
     t.el.classList.toggle("is-solved", on);
+    if (on) showSolution(t);
+  }
+  // пример решения (build_problems.py кладёт его в <template>) показываем только решённым задачам
+  function showSolution(t) {
+    var tpl = t.el.querySelector("template.task-solution");
+    if (!tpl || t.el.querySelector(".task-solution-box")) return;
+    tpl.parentNode.insertBefore(tpl.content.cloneNode(true), tpl);
   }
 
   // ---------- аквариум: за каждую решённую задачу в него заплывает рыбка ----------
